@@ -77,6 +77,15 @@ To ensure the safety of Operator funds, this project was developed using a local
 2. Generated local test data: `node src/dataset_setup.js`
 3. Verified zero-balance logic before deploying to Devnet.
 
+## 🏆 Proof of Work (Submission)
+To verify technical implementation for judges:
+
+*   **Treasury Address (Devnet)**: [`9kYUMqA2KceDtAjgEG1CqhhPhQWNg23PDpcsdn8fmqQ9`](https://solscan.io/account/9kYUMqA2KceDtAjgEG1CqhhPhQWNg23PDpcsdn8fmqQ9?cluster=devnet)
+*   **Sample Reclaim Transaction**:
+    *   **Signature**: `4Ub5SrXCAiwtTEAAy2uws2Kmr6d9UDX1kQvPYsmQDMBBkjyJ8fPEqcWRw2nXjdw6usFFY4uyXxNMg2K2kubGTjdq`
+    *   **Instruction**: `CloseAccount` (Token Program)
+    *   **Result**: 0.002 SOL reclaimed to Treasury.
+
 ## 🔒 Safety & Audit
 The bot enforces strict checks to prevent accidental loss of user funds:
 1.  **Non-Zero Check**: If `tokenAmount.uiAmount > 0`, the account is skipped.

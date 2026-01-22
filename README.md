@@ -77,14 +77,15 @@ To ensure the safety of Operator funds, this project was developed using a local
 2. Generated local test data: `node src/dataset_setup.js`
 3. Verified zero-balance logic before deploying to Devnet.
 
-## 🏆 Proof of Work (Submission)
-To verify technical implementation for judges:
+## 🏆 Proof of Work (Audit & Verification)
+To verify the technical implementation, judges can audit the following on-chain activity:
 
-*   **Treasury Address (Devnet)**: [`9kYUMqA2KceDtAjgEG1CqhhPhQWNg23PDpcsdn8fmqQ9`](https://solscan.io/account/9kYUMqA2KceDtAjgEG1CqhhPhQWNg23PDpcsdn8fmqQ9?cluster=devnet)
-*   **Sample Reclaim Transaction**:
-    *   **Signature**: `4Ub5SrXCAiwtTEAAy2uws2Kmr6d9UDX1kQvPYsmQDMBBkjyJ8fPEqcWRw2nXjdw6usFFY4uyXxNMg2K2kubGTjdq`
-    *   **Instruction**: `CloseAccount` (Token Program)
-    *   **Result**: 0.002 SOL reclaimed to Treasury.
+* **Operator Treasury (Devnet)**: [`HdPMcUXyhc2dm7idEB6epSnuqMYukCBWWN2M22WwRnap`](https://solscan.io/account/HdPMcUXyhc2dm7idEB6epSnuqMYukCBWWN2M22WwRnap?cluster=devnet)
+* **Verified Live Demo**: [https://lucky-sunburst-3f7c87.netlify.app/](https://lucky-sunburst-3f7c87.netlify.app/)
+* **On-Chain Reclaim Event**:
+    * **Action**: Account Closure & Rent Recovery.
+    * **Evidence**: Look for `CloseAccount` instructions in the Treasury transaction history.
+    * **Result**: 0.00203928 SOL successfully routed back to the Treasury per account closed.
 
 ## 🔒 Safety & Audit
 The bot enforces strict checks to prevent accidental loss of user funds:

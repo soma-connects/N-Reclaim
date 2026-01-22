@@ -71,6 +71,12 @@ For background automation, you can run the bot script directly. This is ideal fo
 npx ts-node src/reclaim_bot.ts
 ```
 
+### 🧪 Local Development & Testing
+To ensure the safety of Operator funds, this project was developed using a local Solana cluster:
+1. Started local blockchain: `solana-test-validator`
+2. Generated local test data: `node src/dataset_setup.js`
+3. Verified zero-balance logic before deploying to Devnet.
+
 ## 🔒 Safety & Audit
 The bot enforces strict checks to prevent accidental loss of user funds:
 1.  **Non-Zero Check**: If `tokenAmount.uiAmount > 0`, the account is skipped.

@@ -1,0 +1,13 @@
+node_modules/
+.next/
+.env
+.env.local
+.DS_Store
+test-ledger/
+keypair.json
+solana-install-init.exe
+solana-installer.exe
+solana-suite/
+dist/
+coverage/
+*.log

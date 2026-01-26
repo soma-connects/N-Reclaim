@@ -81,7 +81,7 @@ To ensure the safety of Operator funds, this project was developed using a local
 To verify the technical implementation, judges can audit the following on-chain activity:
 
 * **Operator Treasury (Devnet)**: [`HdPMcUXyhc2dm7idEB6epSnuqMYukCBWWN2M22WwRnap`](https://solscan.io/account/HdPMcUXyhc2dm7idEB6epSnuqMYukCBWWN2M22WwRnap?cluster=devnet)
-* **Verified Live Demo**: [https://lucky-sunburst-3f7c87.netlify.app/](https://lucky-sunburst-3f7c87.netlify.app/)
+* **Verified Live Demo**: [https://n-reclaim.vercel.app/](https://n-reclaim.vercel.app/)
 * **On-Chain Reclaim Event**:
     * **Action**: Account Closure & Rent Recovery.
     * **Evidence**: Look for `CloseAccount` instructions in the Treasury transaction history.
